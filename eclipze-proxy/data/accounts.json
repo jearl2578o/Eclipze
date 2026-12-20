@@ -1,0 +1,187 @@
+{
+  "testplayer1": {
+    "username": "testplayer1",
+    "displayName": "testplayer1",
+    "passwordHash": "b3c1979c6517412822029f10d17b4aacb527e8707c029b8129e7ab015c1aacae24aeb24a0a4a584b808fe9b4b1dafda616000f29ed4fb10f16a5b95091348286",
+    "salt": "534205cd23a01378d11a5d23d78f9ccd",
+    "coins": 150,
+    "totalWon": 0,
+    "totalWagered": 0,
+    "lastBonusAt": 1795361755748,
+    "createdAt": 1795361755748,
+    "progress": {
+      "highScores": {}
+    },
+    "transactions": [
+      {
+        "id": "tx-1795361755748",
+        "type": "bonus",
+        "amount": 150,
+        "note": "Welcome starter coins",
+        "at": 1795361755748
+      }
+    ]
+  },
+  "testplayer2": {
+    "username": "testplayer2",
+    "displayName": "testplayer2",
+    "passwordHash": "19eeb5cfd2a487a770eba6902bac379ef8bdd16b64364edfac8abd03fdb359b0a425b34c5a2becc0dad7f4d6c280871649f26fcdab3dec3f09b892b404f29033",
+    "salt": "2ee3d63492e082bb1d8d9128ba987426",
+    "coins": 150,
+    "totalWon": 0,
+    "totalWagered": 0,
+    "lastBonusAt": 1795361786126,
+    "createdAt": 1795361786126,
+    "progress": {
+      "highScores": {}
+    },
+    "transactions": [
+      {
+        "id": "tx-1795361786126",
+        "type": "bonus",
+        "amount": 150,
+        "note": "Welcome starter coins",
+        "at": 1795361786126
+      }
+    ]
+  },
+  "jae": {
+    "username": "jae",
+    "displayName": "JAE",
+    "isOwner": true,
+    "passwordHash": "335823735b875856a1ce21907c31764325a788a93e0c44aea56db7cef04067ca6657bf079b5620311c47b0d421ce763736e225cf9537e1e5b72db139023c6c8e",
+    "salt": "c1798e556480a11136be340db9959a3e",
+    "coins": 500,
+    "elo": 1200,
+    "bonusClaims": 0,
+    "totalWon": 0,
+    "totalWagered": 0,
+    "lastBonusAt": 1795372117645,
+    "createdAt": 1795393717645,
+    "friends": [],
+    "friendRequests": [],
+    "sentRequests": [],
+    "notifications": [],
+    "progress": {
+      "highScores": {}
+    },
+    "transactions": [
+      {
+        "id": "tx-owner-init",
+        "type": "bonus",
+        "amount": 500,
+        "note": "Owner account initialized",
+        "at": 1795393717645
+      }
+    ]
+  },
+  "verifychess99": {
+    "username": "verifychess99",
+    "displayName": "verifychess99",
+    "passwordHash": "5e1a84af6ba18e36ec06932fa67940da4d5cd929fc7fffbd1f6df13791706dc77f01a9456f90e3f11bf9fb5a1cfe3c5abf2df6c1a0139679fae6d931a227be0d",
+    "salt": "b999dc1e16ddb8de360780a309b78f50",
+    "coins": 150,
+    "elo": 1201,
+    "rapidElo": 1201,
+    "blitzElo": 1200,
+    "bulletElo": 1200,
+    "puzzleRating": 399,
+    "bonusClaims": 0,
+    "totalWon": 0,
+    "totalWagered": 0,
+    "lastBonusAt": 1795832145507,
+    "createdAt": 1795832145507,
+    "friends": [],
+    "friendRequests": [],
+    "sentRequests": [],
+    "notifications": [],
+    "progress": {
+      "highScores": {},
+      "chessHistory": [
+        {
+          "id": "ch-1795832174445",
+          "opponent": "Martin (250)",
+          "mode": "bot",
+          "timeCategory": "rapid",
+          "result": "win",
+          "wager": 0,
+          "eloBefore": 1201,
+          "eloAfter": 1201,
+          "pgn": "1. e4 e5",
+          "movesCount": 24,
+          "accuracy": 75,
+          "reason": "Checkmate",
+          "crownsEarned": 0,
+          "at": 1795832174445
+        },
+        {
+          "id": "ch-1795832174441",
+          "opponent": "Martin (250)",
+          "mode": "bot",
+          "timeCategory": "rapid",
+          "result": "win",
+          "wager": 0,
+          "eloBefore": 1200,
+          "eloAfter": 1201,
+          "pgn": "1. e4 e5 2. Qh5 Nc6 3. Bc4 Nf6 4. Qxf7#",
+          "movesCount": 24,
+          "accuracy": 75,
+          "reason": "Checkmate",
+          "crownsEarned": 3,
+          "at": 1795832174441
+        },
+        {
+          "id": "ch-1795832152306",
+          "opponent": "Bot",
+          "mode": "bot",
+          "timeCategory": "rapid",
+          "result": "win",
+          "wager": 0,
+          "eloBefore": 802,
+          "eloAfter": 802,
+          "pgn": "1. e4 e5",
+          "movesCount": 1,
+          "accuracy": 75,
+          "reason": "Checkmate",
+          "crownsEarned": 0,
+          "at": 1795832152306
+        },
+        {
+          "id": "ch-1795832152301",
+          "opponent": "Bot",
+          "mode": "bot",
+          "timeCategory": "rapid",
+          "result": "win",
+          "wager": 0,
+          "eloBefore": 800,
+          "eloAfter": 802,
+          "pgn": "1. e4 e5 2. Qh5 Nc6 3. Bc4 Nf6 4. Qxf7#",
+          "movesCount": 1,
+          "accuracy": 75,
+          "reason": "Checkmate",
+          "crownsEarned": 0,
+          "at": 1795832152301
+        }
+      ],
+      "chessSolvedPuzzleIds": [
+        "puz-400-1"
+      ],
+      "chessPuzzleCrowns": {
+        "puz-400-1": 3
+      },
+      "chessPuzzlesSolved": 1,
+      "chessCrowns": {
+        "martin": 3
+      }
+    },
+    "transactions": [
+      {
+        "id": "tx-1795832145507",
+        "type": "bonus",
+        "amount": 150,
+        "note": "Welcome starter coins",
+        "at": 1795832145507
+      }
+    ]
+  }
+}

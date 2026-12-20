@@ -1,0 +1,6 @@
+{
+  "name": "Eclipse Proxy",
+  "description": "Stealth web proxy browser with built-in YouTube, Movies cinema, playable UGS arcade games, AI studio, casino, and tab cloaking suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

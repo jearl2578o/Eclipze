@@ -1,0 +1,385 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --eclipse-accent: #7c3aed;
+    --eclipze-accent: #7c3aed;
+    --eclipze-accent-2: #a855f7;
+    --eclipze-accent-rgb: 124, 58, 237;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Global Theme Accent Sync Classes (replaces static indigo/violet/purple with selected theme color) */
+.eclipze-accent-bg {
+  background-color: var(--eclipze-accent) !important;
+}
+.eclipze-accent-gradient {
+  background-image: linear-gradient(135deg, var(--eclipze-accent), var(--eclipze-accent-2)) !important;
+}
+.eclipze-accent-text {
+  color: var(--eclipze-accent-2) !important;
+}
+.eclipze-accent-border {
+  border-color: rgba(var(--eclipze-accent-rgb), 0.48) !important;
+}
+.eclipze-accent-soft {
+  background-color: rgba(var(--eclipze-accent-rgb), 0.16) !important;
+  border-color: rgba(var(--eclipze-accent-rgb), 0.38) !important;
+}
+.eclipze-accent-shadow {
+  box-shadow: 0 8px 26px -6px rgba(var(--eclipze-accent-rgb), 0.45) !important;
+}
+
+/* Global Cinema "Lights Off" Full-Workspace Dimming */
+.eclipze-lights-off {
+  background-color: #000000 !important;
+}
+.eclipze-lights-off aside,
+.eclipze-lights-off header,
+.eclipze-lights-off nav,
+.eclipze-lights-off footer {
+  background-color: #050507 !important;
+  border-color: rgba(255, 255, 255, 0.06) !important;
+}
+.eclipze-lights-off .eclipze-important-btn {
+  background-color: #3f3f46 !important;
+  background-image: none !important;
+  border-color: #52525b !important;
+  color: #f4f4f5 !important;
+  box-shadow: none !important;
+}
+.eclipze-lights-off .eclipze-important-btn:hover {
+  background-color: #52525b !important;
+}
+.eclipze-lights-off button:not(.eclipze-important-btn) {
+  background-color: rgba(24, 24, 27, 0.72) !important;
+  border-color: rgba(255, 255, 255, 0.07) !important;
+  color: #a1a1aa !important;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.dyslexia-mode {
+  letter-spacing: 0.035em;
+  word-spacing: 0.12em;
+  line-height: 1.65;
+}
+
+.high-contrast-mode * {
+  --tw-border-opacity: 1;
+}
+
+.high-contrast-mode button,
+.high-contrast-mode input,
+.high-contrast-mode select {
+  outline-offset: 1px;
+}
+
+.reduced-motion-mode *,
+.reduced-motion-mode *::before,
+.reduced-motion-mode *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}
+
+/* Veil-Inspired Global Motion & More Animations Mode */
+@keyframes eclipzeFadeUp {
+  0% { opacity: 0; transform: translate3d(0, 10px, 0) scale(0.985); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes eclipzePopIn {
+  0% { opacity: 0; transform: scale(0.92); }
+  70% { opacity: 1; transform: scale(1.02); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes eclipzeAmbientFloat {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -6px, 0); }
+}
+
+.animate-eclipze-enter {
+  animation: eclipzeFadeUp 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-eclipze-pop {
+  animation: eclipzePopIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.more-animations-mode button,
+.more-animations-mode a {
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease, border-color 180ms ease, box-shadow 200ms ease, color 160ms ease, opacity 160ms ease;
+}
+
+.more-animations-mode button:active:not(:disabled) {
+  transform: scale(0.965);
+}
+
+.more-animations-mode .eclipze-card-hover {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), border-color 220ms ease, box-shadow 260ms ease;
+}
+
+.more-animations-mode .eclipze-card-hover:hover {
+  transform: translateY(-4px) scale(1.012);
+  box-shadow: 0 18px 40px -12px rgba(var(--eclipze-accent-rgb), 0.32);
+}
+
+/* Custom Equippable Cursors */
+.cursor-cosmic, .cursor-cosmic * {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M4 3l14 9-6 2-2 6z' fill='%23a855f7' stroke='%23ffffff' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 4 3, auto !important;
+}
+.cursor-crosshair, .cursor-crosshair * {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='7' fill='none' stroke='%2322d3ee' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23ffffff'/%3E%3Cpath d='M12 2v4M12 18v4M2 12h4M18 12h4' stroke='%2322d3ee' stroke-width='1.6'/%3E%3C/svg%3E") 12 12, crosshair !important;
+}
+.cursor-blade, .cursor-blade * {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M3 3l15 7-5 3-3 5z' fill='%23fbbf24' stroke='%23000000' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 3 3, auto !important;
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+@keyframes driftSlow {
+  0% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -12px, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes coinFlip3D {
+  0% { transform: perspective(600px) rotateY(0deg) scale(1); }
+  50% { transform: perspective(600px) rotateY(900deg) scale(1.22) translateY(-16px); }
+  100% { transform: perspective(600px) rotateY(1800deg) scale(1); }
+}
+
+@keyframes cardReveal {
+  0% { transform: perspective(600px) rotateY(90deg) scale(0.92); opacity: 0.4; }
+  100% { transform: perspective(600px) rotateY(0deg) scale(1); opacity: 1; }
+}
+
+@keyframes reelSpin {
+  0% { transform: translateY(-28px); opacity: 0.45; filter: blur(1.5px); }
+  50% { transform: translateY(28px); opacity: 0.75; filter: blur(2px); }
+  100% { transform: translateY(0); opacity: 1; filter: blur(0); }
+}
+
+.animate-drift-slow {
+  animation: driftSlow 9s ease-in-out infinite;
+}
+
+.animate-coin-flip {
+  animation: coinFlip3D 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-card-reveal {
+  animation: cardReveal 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-reel-spin {
+  animation: reelSpin 0.14s linear infinite;
+}
+
+/* Complete Chess.com Animation Suite */
+:root {
+  --chess-anim-ms: 175ms;
+}
+
+@keyframes chessMoveSlide {
+  0% { transform: translate3d(var(--chess-dx, 0px), var(--chess-dy, 0px), 0) scale(1.08); }
+  65% { transform: translate3d(0, 0, 0) scale(1.02); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes chessMoveArcade {
+  0% { transform: translate3d(var(--chess-dx, 0px), var(--chess-dy, 0px), 0) scale(1.16) rotate(-4deg); }
+  65% { transform: translate3d(0, -5px, 0) scale(1.08) rotate(2deg); }
+  85% { transform: translate3d(0, 2px, 0) scale(0.97) rotate(0deg); }
+  100% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+}
+
+@keyframes chessCaptureBurst {
+  0% { opacity: 0.9; transform: scale(0.4); }
+  70% { opacity: 0.45; transform: scale(1.15); }
+  100% { opacity: 0; transform: scale(1.32); }
+}
+
+@keyframes chessCheckPulse {
+  0%, 100% { box-shadow: inset 0 0 18px 4px rgba(239, 68, 68, 0.78); }
+  50% { box-shadow: inset 0 0 28px 10px rgba(220, 38, 38, 0.96); }
+}
+
+@keyframes chessPromoGlow {
+  0% { transform: scale(0.6) rotate(-14deg); filter: drop-shadow(0 0 16px rgba(250, 204, 21, 0.95)); }
+  60% { transform: scale(1.14) rotate(4deg); filter: drop-shadow(0 0 20px rgba(250, 204, 21, 0.85)); }
+  100% { transform: scale(1) rotate(0deg); filter: none; }
+}
+
+@keyframes chessLegalDotPop {
+  0% { transform: scale(0.25); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes chessIllegalXFlash {
+  0% { opacity: 0; transform: scale(0.55) rotate(-10deg); }
+  22% { opacity: 1; transform: scale(1.12) rotate(4deg); }
+  75% { opacity: 0.95; transform: scale(1) rotate(0deg); }
+  100% { opacity: 0; transform: scale(0.85) rotate(0deg); }
+}
+
+@keyframes chessArrowDraw {
+  0% { stroke-dashoffset: 600; opacity: 0.35; }
+  100% { stroke-dashoffset: 0; opacity: 0.92; }
+}
+
+@keyframes chessResultBadgePop {
+  0% { transform: scale(0) rotate(-25deg); opacity: 0; }
+  70% { transform: scale(1.22) rotate(6deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+@keyframes chessBrilliantRing {
+  0% { transform: scale(0.65); opacity: 0.95; box-shadow: 0 0 0 0 rgba(27, 172, 166, 0.85); }
+  100% { transform: scale(1.38); opacity: 0; box-shadow: 0 0 0 14px rgba(27, 172, 166, 0); }
+}
+
+.animate-chess-slide,
+.animate-chess-move {
+  will-change: transform;
+  animation: chessMoveSlide var(--chess-anim-ms, 175ms) cubic-bezier(0.2, 0.88, 0.32, 1) forwards;
+}
+
+.animate-chess-arcade {
+  will-change: transform;
+  animation: chessMoveArcade var(--chess-anim-ms, 210ms) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-chess-capture,
+.animate-chess-capture-ring {
+  animation: chessCaptureBurst calc(var(--chess-anim-ms, 175ms) * 1.75) cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-chess-check-pulse {
+  animation: chessCheckPulse 1.15s ease-in-out infinite;
+}
+
+.animate-chess-promo {
+  animation: chessPromoGlow 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-chess-legal-dot {
+  animation: chessLegalDotPop 130ms cubic-bezier(0.2, 0.85, 0.35, 1) forwards;
+}
+
+.animate-chess-illegal-x {
+  animation: chessIllegalXFlash 540ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-chess-arrow {
+  stroke-dasharray: 600;
+  animation: chessArrowDraw 240ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-chess-badge,
+.animate-chess-badge-pop {
+  animation: chessResultBadgePop 360ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-chess-brilliant-ring {
+  animation: chessBrilliantRing 680ms ease-out forwards;
+}
+
+@keyframes ytMarquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-yt-marquee {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: ytMarquee 11s linear infinite;
+}
+
+.font-yt {
+  font-family: 'YouTube Sans', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-music {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-hcpss,
+.font-hcpss h1,
+.font-hcpss h2,
+.font-hcpss h3 {
+  font-family: 'Segoe UI', 'Open Sans', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes proxyLoadSlide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(300%); }
+}
+
+.animate-proxy-load {
+  animation: proxyLoadSlide 1.15s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-drift-slow,
+  .animate-coin-flip,
+  .animate-card-reveal,
+  .animate-reel-spin,
+  .animate-chess-slide,
+  .animate-chess-capture-ring,
+  .animate-chess-check-pulse,
+  .animate-chess-promo,
+  .animate-chess-legal-dot,
+  .animate-chess-arrow,
+  .animate-chess-badge,
+  .animate-eclipze-enter,
+  .animate-eclipze-pop,
+  .animate-yt-marquee,
+  .animate-proxy-load {
+    animation: none !important;
+  }
+}
